@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="Conversor de imagen a texto - Extraer texto de imagen">
+    <meta name="author" content="Mauro C. Vera">
+    <title>Conversor de imagen a texto - Extraer texto de imagen</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="header">
+    <h1>Interpretador de texto Nuevo Derecho UBA</h1>
+    <img src="logo.png" alt="Logo" width="360" height="120">
+  </div>
+  <br>
+  <br>
+  <br>
+  <br>
+    Detector de texto en imágenes y conversor a texto simplificado. 
+    <br>Sube tu imagen para que el interpretador para analizarlo y convertirlo en texto.
+    <br>Solo debes copiar el texto de la derecha y pegarlo en el editor de textos de tu preferencia.
+    <br>
+    <br>
+      </button>
+    </nav>
+    
+            <div class="col-12 col-md-6">
+                <p>Selección de imagen</p>
+                <img class="img-fluid" id="imagenPrevisualizacion">
+                <div class="custom-file">
+                    <input id="archivo" type="file" >
+                   
+                </div>
+                <br><br>
+                <button id="btnDetectar">Detectar</button>
+            </div>
+            <br>
+            <br>
+            <div class="col-12 col-md-6">
+                <p>Resultados</p>
+                <p id="estado"></p>
+            </div>
+
+        </div>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src='https://unpkg.com/tesseract.js@2.0.0-alpha.7/dist/tesseract.min.js'></script>
+    <script src="script.js"></script>
+
+</body>
+
+<footer>
+	<br><br><br><br><br><br><br>
+
+    <p>Interpretador de texto ND UBA ©2019-@2024 todos los derechos reservados - Soporte tecnico Studio El Jampost - Desarrollo Apps <a href="https://github.com/MauroCVera" style = "color: white">MCV<a href="https://github.com/MauroCVera" style = "color: white"><img src="logomcvmini.png" alt="Github MCV" width="70" height="70" /></a></a></p>
+</footer>>
+
+</html>
